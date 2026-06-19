@@ -1,0 +1,6 @@
+{
+  "name": "Blaze Town RP",
+  "description": "الموقع الرسمي لسيرفر Blaze Town Roleplay (BTRP) - استعرض القوانين، تعرف على الإدارة، واكتشف الميزات الفريدة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
